@@ -1,5 +1,5 @@
 # Selmate
-Selmate is a **_highly experimental_** Selenium app to perform some simple tasks configured with JSON files
+Selmate is a **_highly experimental_** Selenium app to perform some simple tasks configured via JSON files
 
 # Requirement
 - Python 3.8+
